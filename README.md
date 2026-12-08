@@ -8,7 +8,7 @@ Scrape **OnlineJobs.ph jobs** into JSON or CSV from Python: title, employer, typ
 
 [OnlineJobs.ph](https://www.onlinejobs.ph) is the largest job board for hiring Filipino virtual assistants and remote workers. This repository is a small, tested Python client for the hosted
 **[OnlineJobs.ph Scraper | Philippine Remote & VA Jobs with Wages](https://apify.com/data_daemon/onlinejobs-ph-scraper)** on Apify: no browser, proxy, login or scraper maintenance on your side. Price:
-**$0.80 per 1,000 jobs, details included, plus $0.001 per run**; Apify's free plan ($5 of credit every month) covers about 6,000 jobs.
+**$2 per 1,000 jobs, details included, plus $0.001 per run**; Apify's free plan ($5 of credit every month) covers about 2,500 jobs.
 
 ## Quick start
 
