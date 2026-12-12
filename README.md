@@ -138,7 +138,7 @@ Employers type wages freely (`$5/hr`, `PHP 25,000 - 30,000 / month`, `negotiable
 
 ### Can I follow every new job each day?
 
-Run with no keyword, `--max 0` and `--only-new my-feed` once a day: each search returns up to 285 of the newest jobs, and only the ones not delivered before are kept and charged.
+A daily run can miss posts. Run with no keyword and `--only-new my-feed` to keep the same memory. Check `searchWindows` in the run’s `RUN-SUMMARY` before choosing an interval. A 12 December 2026 sample spanned 17.5 hours. If you use `--max 0`, set `--max-cost` to limit spending. Every start and each new job count toward the cost.
 
 ### Is it legal to scrape OnlineJobs.ph?
 
