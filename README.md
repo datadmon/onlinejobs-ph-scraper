@@ -13,7 +13,7 @@ Scrape **OnlineJobs.ph jobs** into JSON or CSV from Python: title, employer, typ
 ## Quick start
 
 ```bash
-pip install apify-client
+pip install -r requirements.txt    # apify-client 1.12.1 to 2.x; version 3 returns objects
 export APIFY_TOKEN=your_token      # Apify Console > Settings > Integrations
 python scrape.py --keyword "virtual assistant" --max 50
 ```
@@ -105,7 +105,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install apify-client && python scrape.py --keyword "virtual assistant" --only-new onlinejobs-daily --max 0
+      - run: pip install -r requirements.txt && python scrape.py --keyword "virtual assistant" --only-new onlinejobs-daily --max 0
         env: {APIFY_TOKEN: "${{ secrets.APIFY_TOKEN }}"}
       - uses: actions/upload-artifact@v4
         with: {name: onlinejobs-jobs, path: "onlinejobs-jobs.*"}
@@ -124,7 +124,7 @@ curl -X POST "https://api.apify.com/v2/acts/data_daemon~onlinejobs-ph-scraper/ru
 **Apify CLI:** `apify call data_daemon/onlinejobs-ph-scraper --input-file examples/input.json`
 
 **No code:** open the [Actor page](https://apify.com/data_daemon/onlinejobs-ph-scraper), fill the form and export to CSV/Excel, or connect it to Google Sheets,
-Zapier, Make or n8n. AI agents can call it through the Apify MCP server (`https://mcp.apify.com`).
+Zapier, Make or n8n. AI agents can call it as an MCP tool: `https://mcp.apify.com/?tools=data_daemon/onlinejobs-ph-scraper`, with an Apify token as bearer token.
 
 ## FAQ
 
@@ -149,7 +149,7 @@ data, not personal profiles. Check the rules that apply to your use of the data 
 
 - [Career Site Jobs API – Workday, Greenhouse, Lever, Ashby](https://apify.com/data_daemon/career-site-jobs-scraper)
 - [Welcome to the Jungle Jobs Scraper | WTTJ API & New Job Feed](https://apify.com/data_daemon/welcome-to-the-jungle-jobs-scraper)
-- [Gupy Jobs Scraper | Brazil Jobs with Descriptions (Gupy Portal)](https://apify.com/data_daemon/gupy-jobs-scraper)
+- [Gupy Jobs Scraper | Brazil Jobs & Vagas with Descriptions](https://apify.com/data_daemon/gupy-jobs-scraper)
 - [India Job Alerts](https://github.com/datadmon/india-job-alerts): new jobs from seven Indian boards every morning via GitHub Actions
 - [All Daemon Data Actors](https://apify.com/data_daemon)
 
